@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập | CRM Lavis Brothers</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.sh/@google/genai@^0.7.0"
+        }
+      }
+    </script>
+</head>
+<body>
+    <main class="login-page">
+        <div class="illustration-container">
+            <svg class="illustration-svg" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+              <rect x="350" y="50" width="120" height="180" rx="10" fill="#2a5298" />
+              <rect x="365" y="180" width="25" height="40" fill="#FFFFFF" />
+              <rect x="400" y="140" width="25" height="80" fill="#FFFFFF" />
+              <rect x="435" y="110" width="25" height="110" fill="#FFFFFF" />
+              <g id="woman">
+                <circle cx="280" cy="180" r="25" fill="#F2D5B5" />
+                <path d="M255 200 h 50 v 100 a 10 10 0 0 1 -10 10 h -30 a 10 10 0 0 1 -10 -10 v -100" fill="#1A3D70" />
+                <path d="M280 155 C 260 140, 250 170, 255 190 C 255 190, 305 190, 305 190 C 310 170, 300 140, 280 155" fill="#333333" />
+                <rect x="310" y="210" width="10" height="40" rx="5" fill="#F2D5B5" />
+                <rect x="313" y="245" width="5" height="30" fill="#A0522D" />
+                <path d="M310 275 h 10 v 10 h -10 z" fill="#FFFFFF"/>
+                <path d="M240 310 h 20 v 30 h-20z" fill="#E0E0E0"/>
+              </g>
+              <g id="man">
+                <circle cx="120" cy="200" r="30" fill="#E0AC87" />
+                <path d="M90 225 h 60 v 120 a 10 10 0 0 1 -10 10 h -40 a 10 10 0 0 1 -10 -10 v -120" fill="#1A3D70" />
+                <path d="M90 225 C 90 255, 150 255, 150 225 L 150 245 L 90 245 Z" fill="#F7B731" />
+                <path d="M95 180 C 105 170, 135 170, 145 180 L 150 200 L 90 200 Z" fill="#554433" />
+                <polygon points="155,240 225,230 235,290 165,300" fill="#D3D3D3" />
+                <polygon points="160,242 220,234 230,284 170,292" fill="#F5F5F5" />
+              </g>
+            </svg>
+        </div>
+        <div class="form-wrapper">
+            <div class="login-form">
+                <div class="logo">
+                    <svg class="logo-icon" width="48" height="56" viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 0L4 8V26C4 40.8 12.8 53.6 24 56C35.2 53.6 44 40.8 44 26V8L24 0Z" fill="#1A3D70"/>
+                        <path d="M21.0001 40V22H32.0001V26H25.0001V40H21.0001Z" fill="#F7B731"/>
+                    </svg>
+                    <span class="logo-text">LAVIS<br>BROTHERS</span>
+                </div>
+                <h1 class="welcome-title">Chào mừng đến với<br>CRM Lavis Brothers</h1>
+                <form action="#" method="POST">
+                    <div class="input-group">
+                        <label for="username">Email / Username</label>
+                        <input type="text" id="username" name="username" placeholder="Nhập email hoặc tài khoản" required aria-label="Email hoặc Username">
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Mật khẩu</label>
+                        <input type="password" id="password" name="password" placeholder="Nhập mật khẩu" required aria-label="Mật khẩu">
+                    </div>
+                    <div class="form-options">
+                        <input type="checkbox" id="remember-me" name="remember-me">
+                        <label for="remember-me">Ghi nhớ đăng nhập</label>
+                    </div>
+                    <button type="submit">Đăng nhập</button>
+                </form>
+                <div class="form-links">
+                    <a href="#">Quên mật khẩu?</a>
+                    <a href="#">Đăng ký tài khoản mới</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>
